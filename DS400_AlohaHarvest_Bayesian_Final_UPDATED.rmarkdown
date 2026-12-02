@@ -25,6 +25,7 @@ The analysis dataset contains...
 
 ```{r}
 library(tidyverse)
+library(here)
 library(rstanarm)
 library(bayesplot)
 library(bayesrules)
